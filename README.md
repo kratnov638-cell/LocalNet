@@ -26,6 +26,3 @@ cargo build --workspace --release
 ```
 
 Do not install drivers or alter host routes/firewall as part of core unit testing.
-
-## Engineering notes
-
