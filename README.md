@@ -29,4 +29,3 @@ Do not install drivers or alter host routes/firewall as part of core unit testin
 
 ## Engineering notes
 
-Private development handoff notes are kept in `.agent-notes/` and excluded from Git. Read `.agent-notes/PROJECT_STATE.md` and `.agent-notes/README.md` before continuing development.
