@@ -1,0 +1,46 @@
+# Private local assistant handoff notes
+.agent-notes/
+
+# Rust
+/target/
+**/target/
+
+# Android / Gradle
+**/.gradle/
+**/build/
+**/.cxx/
+**/.externalNativeBuild/
+local.properties
+
+# IDE and local environment
+.idea/
+.vscode/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.env
+.env.*
+!.env.example
+
+# Secrets, logs and local test output
+*.log
+*.log.*
+*.dmp
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+test-artifacts/
+
+# OS-generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary editor files
+*.swp
+*.swo
+*~

@@ -1,0 +1,12 @@
+[package]
+name = "localnet-core"
+version = "0.1.0"
+description = "Platform-independent state and packet primitives for LocalNet"
+edition.workspace = true
+
+[lib]
+name = "localnet_core"
+path = "src/lib.rs"
+
+[lints]
+workspace = true
