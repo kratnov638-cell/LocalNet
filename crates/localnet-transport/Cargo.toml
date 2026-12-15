@@ -1,0 +1,12 @@
+[package]
+name = "localnet-transport"
+version = "0.1.0"
+description = "Bounded UDP transport primitives for LocalNet"
+edition.workspace = true
+
+[dependencies]
+localnet-core = { path = "../localnet-core" }
+getrandom = "0.3"
+
+[lints]
+workspace = true

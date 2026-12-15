@@ -44,3 +44,26 @@ Desktop.ini
 *.swp
 *.swo
 *~
+
+
+# Local captures and temporary release artifacts
+/android/.kotlin/
+*.etl
+*.cab
+/localnet-pc-response.txt
+/localnet-phone-udp*.txt
+/localnet-phone-udp*.xml
+/windows/service/windows-service.exe
+*.apk
+*.aab
+*.jks
+*.keystore
+relay.conf
+
+# Local configurations, signing inputs, and Windows build output
+coordinator.conf
+direct-stun.conf
+key.properties
+*.lnk
+*.exe
+*.dll

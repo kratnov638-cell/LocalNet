@@ -1,0 +1,1 @@
+{"version":1,"request_id":9,"result":{"status":"ok","data":{"kind":"network","network_id":"01010101010101010101010101010101","overlay_prefix":"10.77.0.0/24","local_overlay_ipv4":"10.77.0.1"}}}

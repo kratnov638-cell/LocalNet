@@ -1,0 +1,15 @@
+[package]
+name = "localnet-service"
+version = "0.1.0"
+description = "Windows process foundation and diagnostics for LocalNet"
+edition.workspace = true
+
+[[bin]]
+name = "localnet-service"
+path = "src/main.rs"
+
+[dependencies]
+localnet-transport = { path = "../localnet-transport" }
+
+[lints]
+workspace = true

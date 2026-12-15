@@ -1,0 +1,21 @@
+[package]
+name = "localnet-ui"
+version = "0.1.0"
+description = "Unprivileged Windows desktop interface for LocalNet"
+edition.workspace = true
+build = "build.rs"
+
+[[bin]]
+name = "localnet"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.38", default-features = false, features = ["clipboard", "default_fonts", "wgpu_no_default_features"] }
+wgpu = { version = "30.0", default-features = false, features = ["dx12", "std", "wgsl"] }
+localnet-core = { path = "../localnet-core" }
+localnet-ipc = { path = "../localnet-ipc" }
+qrcodegen = "1.8"
+serde_json = "1"
+
+[lints]
+workspace = true

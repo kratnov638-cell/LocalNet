@@ -1,6 +1,12 @@
 [workspace]
 resolver = "2"
-members = ["crates/localnet-core"]
+members = [
+    "crates/localnet-core",
+    "crates/localnet-transport",
+    "crates/localnet-service",
+    "crates/localnet-ipc",
+    "crates/localnet-ui",
+]
 
 [workspace.package]
 edition = "2021"
